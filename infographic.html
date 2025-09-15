@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The World of Words: A Global Language Learning Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script
+        src="infographic.js"
+        type="module"></script>
+        
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F9FA;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .flowchart-step {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            color: #2D2D2D;
+            font-weight: bold;
+            min-height: 100px;
+        }
+        .flowchart-arrow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: #4ECDC4;
+            transform: rotate(90deg);
+        }
+        @media (min-width: 768px) {
+             .flowchart-arrow {
+                transform: rotate(0deg);
+            }
+        }
+    </style>
+</head>
+<body class="text-[#2D2D2D]">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#FF6B6B] mb-2">The World of Words</h1>
+            <p class="text-lg md:text-xl text-gray-600">A Deep Dive into Global Language Learning in 2025</p>
+        </header>
+
+        <main>
+            <section class="mb-16">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-center md:text-left">
+                        <h2 class="text-3xl font-bold text-[#45B7D1] mb-4">A Planet of Voices</h2>
+                         <p class="text-7xl font-black text-[#2D2D2D] leading-tight">7,164</p>
+                        <p class="text-2xl font-bold text-gray-700 mb-4">languages are spoken across the globe today.</p>
+                        <p class="text-base text-gray-600">This incredible linguistic diversity is a testament to human culture, yet many of these voices are fading. A significant portion of the world's languages are considered endangered, spoken by only a small number of people.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-bold text-center mb-4">The State of Global Languages</h3>
+                        <div class="chart-container h-64 md:h-80">
+                            <canvas id="endangeredLanguagesChart"></canvas>
+                        </div>
+                         <p class="text-center text-sm text-gray-500 mt-4">A staggering number of languages are at risk of disappearing within a generation, highlighting the importance of preservation efforts.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="mb-16 bg-white rounded-lg shadow-md p-6 md:p-8">
+                 <h2 class="text-3xl font-bold text-[#4ECDC4] text-center mb-2">Who Dominates the Conversation?</h2>
+                 <p class="text-center text-gray-600 mb-8">While thousands of languages exist, a small fraction account for the majority of global speakers, both native and as a second language. English has solidified its position as the world's lingua franca.</p>
+                <div class="chart-container mx-auto h-96 max-h-[500px]">
+                    <canvas id="mostSpokenLanguagesChart"></canvas>
+                </div>
+            </section>
+
+            <section class="mb-16">
+                <h2 class="text-3xl font-bold text-[#FF6B6B] text-center mb-8">The Rise of Digital Learning</h2>
+                 <p class="text-center text-gray-600 mb-8 max-w-3xl mx-auto">Technology has revolutionized language education. The online learning market has seen explosive growth, making it easier and more accessible than ever for people to acquire new language skills from anywhere in the world.</p>
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                     <div class="chart-container mx-auto h-80 max-h-[450px]">
+                        <canvas id="marketGrowthChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-16">
+                 <h2 class="text-3xl font-bold text-[#45B7D1] text-center mb-2">The World's Classroom: What's on the Syllabus?</h2>
+                 <p class="text-center text-gray-600 mb-8">When it comes to learning a new language, some choices are far more popular than others. English remains the undisputed leader, but other languages are in high demand for business, travel, and cultural enrichment.</p>
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <div class="chart-container mx-auto h-96 max-h-[500px]">
+                        <canvas id="mostLearnedLanguagesChart"></canvas>
+                    </div>
+                </div>
+            </section>
+            
+             <section class="mb-16">
+                <h2 class="text-3xl font-bold text-center mb-8 text-[#4ECDC4]">More Than Words: The Benefits of a Second Language</h2>
+                 <p class="text-center text-gray-600 mb-8 max-w-3xl mx-auto">Learning another language is a powerful investment in yourself. The advantages extend far beyond communication, boosting your brainpower, enhancing your career prospects, and deepening your connection to the world.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-2xl font-bold mb-4 text-[#FF6B6B] flex items-center"><span class="text-3xl mr-3">🧠</span>Cognitive Boost</h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start"><span class="font-bold text-[#FF6B6B] mr-2">✓</span><strong>Enhanced Memory:</strong> Juggling vocabularies strengthens your mental recall.</li>
+                            <li class="flex items-start"><span class="font-bold text-[#FF6B6B] mr-2">✓</span><strong>Improved Problem-Solving:</strong> You learn to think more flexibly and approach challenges from multiple perspectives.</li>
+                            <li class="flex items-start"><span class="font-bold text-[#FF6B6B] mr-2">✓</span><strong>Better Multitasking:</strong> The brain skill of switching between languages translates to other tasks.</li>
+                             <li class="flex items-start"><span class="font-bold text-[#FF6B6B] mr-2">✓</span><strong>Delayed Cognitive Decline:</strong> Studies show multilingualism can help stave off age-related mental issues.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-2xl font-bold mb-4 text-[#45B7D1] flex items-center"><span class="text-3xl mr-3">💼</span>Social & Career Advantages</h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start"><span class="font-bold text-[#45B7D1] mr-2">✓</span><strong>Increased Job Opportunities:</strong> Bilingual candidates are highly sought after in the global marketplace.</li>
+                            <li class="flex items-start"><span class="font-bold text-[#45B7D1] mr-2">✓</span><strong>Deeper Cultural Connections:</strong> Speaking the local language transforms travel experiences.</li>
+                            <li class="flex items-start"><span class="font-bold text-[#45B7D1] mr-2">✓</span><strong>Enhanced Communication:</strong> Gain a deeper understanding of nuance and expression.</li>
+                             <li class="flex items-start"><span class="font-bold text-[#45B7D1] mr-2">✓</span><strong>Higher Earning Potential:</strong> Language skills can lead to promotions and specialized roles.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <section>
+                <h2 class="text-3xl font-bold text-center mb-8 text-[#FED766]">The Learner's Journey</h2>
+                <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">The path to fluency is a marathon, not a sprint. It involves distinct stages and common challenges that every learner must navigate. Understanding the process can make the journey more rewarding.</p>
+                <div class="grid grid-cols-1 md:grid-cols-7 items-center gap-4">
+                    <div class="flowchart-step bg-[#FF6B6B] bg-opacity-30"><span><strong>1. Motivation</strong><br>Finding your "why"—for travel, career, or passion.</span></div>
+                    <div class="flowchart-arrow">»</div>
+                    <div class="flowchart-step bg-[#FED766] bg-opacity-40"><span><strong>2. Foundation</strong><br>Choosing a method and learning the basics.</span></div>
+                    <div class="flowchart-arrow">»</div>
+                    <div class="flowchart-step bg-[#4ECDC4] bg-opacity-30"><span><strong>3. Practice</strong><br>Overcoming fear of mistakes through consistent use.</span></div>
+                    <div class="flowchart-arrow">»</div>
+                    <div class="flowchart-step bg-[#45B7D1] bg-opacity-30"><span><strong>4. Fluency</strong><br>Achieving confident and natural communication.</span></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center mt-16 border-t pt-8">
+            <p class="text-gray-500 text-sm">Infographic created using data from Ethnologue, Market Research Future, Visual Capitalist, and other publicly available sources for 2025.</p>
+        </footer>
+    </div>
+
+    <script>
+        const FONT_COLOR = '#2D2D2D';
+        const GRID_COLOR = '#EAEAEA';
+        const PALETTE = {
+            red: '#FF6B6B',
+            teal: '#4ECDC4',
+            blue: '#45B7D1',
+            yellow: '#FED766',
+            gray: '#C0C0C0'
+        };
+
+        Chart.defaults.font.family = "'Inter', sans-serif";
+        Chart.defaults.color = FONT_COLOR;
+        
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+              return label.join(' ');
+            } else {
+              return label;
+            }
+        };
+        
+        function wrapLabel(label, maxLength = 16) {
+            if (label.length <= maxLength) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + word).length > maxLength) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            }
+            lines.push(currentLine.trim());
+            return lines.filter(line => line);
+        }
+
+        new Chart(document.getElementById('endangeredLanguagesChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['At Risk / Endangered', 'Stable / Thriving'],
+                datasets: [{
+                    label: 'Language Status',
+                    data: [40, 60],
+                    backgroundColor: [PALETTE.red, PALETTE.teal],
+                    borderColor: '#FFFFFF',
+                    borderWidth: 4,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                    },
+                    tooltip: {
+                         callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const mostSpokenLabels = ['English', 'Mandarin Chinese', 'Hindi', 'Spanish', 'French', 'Standard Arabic'];
+        new Chart(document.getElementById('mostSpokenLanguagesChart'), {
+            type: 'bar',
+            data: {
+                labels: mostSpokenLabels.map(l => wrapLabel(l)),
+                datasets: [{
+                    label: 'Total Speakers (in Millions)',
+                    data: [1500, 1200, 609, 558, 312, 335],
+                    backgroundColor: [PALETTE.blue, PALETTE.red, PALETTE.yellow, PALETTE.teal, PALETTE.gray, PALETTE.blue],
+                    borderRadius: 5,
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        grid: { color: GRID_COLOR }
+                    },
+                    y: {
+                        grid: { display: false }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        callbacks: {
+                           title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+        
+        new Chart(document.getElementById('marketGrowthChart'), {
+            type: 'line',
+            data: {
+                labels: ['2022', '2023', '2024', '2025', '2026', '2027'],
+                datasets: [{
+                    label: 'Market Size (in Billion USD)',
+                    data: [16.5, 18.9, 21.5, 24.4, 28.1, 32.5],
+                    borderColor: PALETTE.red,
+                    backgroundColor: `${PALETTE.red}33`,
+                    fill: true,
+                    tension: 0.4,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: { 
+                        beginAtZero: true,
+                        grid: { color: GRID_COLOR }
+                    },
+                     x: {
+                        grid: { display: false }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                         callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const mostLearnedLabels = ['English', 'French', 'Mandarin', 'Spanish', 'German', 'Italian'];
+        new Chart(document.getElementById('mostLearnedLanguagesChart'), {
+            type: 'bar',
+            data: {
+                labels: mostLearnedLabels.map(l => wrapLabel(l)),
+                datasets: [{
+                    label: 'Number of Learners (in Millions)',
+                    data: [1500, 82, 30, 14.5, 14.5, 8],
+                    backgroundColor: PALETTE.teal,
+                    borderRadius: 5,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                     y: {
+                        beginAtZero: true,
+                        grid: { color: GRID_COLOR }
+                    },
+                    x: {
+                        grid: { display: false }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false,
+                    },
+                     tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+    </script>
+</body>
+</html>
